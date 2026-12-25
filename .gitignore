@@ -1,0 +1,39 @@
+
+# Maven generated files
+target/
+
+# Java compiled files
+*.class
+
+# Local database - contains student data
+database.db
+*.sqlite
+*.sqlite3
+
+# Python cache
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# IDE files
+.idea/
+.vscode/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Tomcat generated files
+logs/
+temp/
+work/
+
+# Local uploads
+uploads/
+CampusDriveUploads/
